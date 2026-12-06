@@ -1,118 +1,102 @@
-<p align="center"><img src="desktop/icon.png" width="96" alt="Thoughts Maker logo"></p>
+<p align="center"><img src="assets/icon.png" width="112" alt="Thoughts Maker logo"></p>
 
-# Thoughts Maker
+<h1 align="center">Thoughts Maker</h1>
 
-A free, local-first writing app for books, studies and articles — with full Arabic (right-to-left) support.
-Everything is saved as plain files in a folder on your own computer (the **vault**); nothing goes online.
+<p align="center">
+A free writing app for books, studies and articles — with full Arabic (right-to-left) support.<br>
+Everything stays on your computer, as ordinary folders and Markdown files.
+</p>
 
-## Features
+<p align="center">
+<a href="https://github.com/Ryobyte/thoughts-maker-exe/releases/latest"><b>⬇ Download for Windows</b></a>
+&nbsp;·&nbsp;
+<a href="#عربي">عربي</a>
+</p>
 
-**Writing**
-- **Workflows** — one per book, course or article, each with its own pages and research. Start from a template (Book, Study, Article, Blank); rename, copy, delete (with undo).
-- **Binder** with folders and pages; drag to reorder. New items are numbered automatically (Scene 2, Chapter 2…).
-- Three views: **Editor** (one page), **Scrivenings** (a whole folder as one text), **Corkboard** (index cards to plan and reorder).
-- **Arabic and English** in the same text: each paragraph picks its own direction; Arabic uses Noto Naskh, Latin uses Literata.
-- **Links in the text**: type `!` and a name to link a saved link, page, image or PDF (blue and clickable). Select text and use the link button for a web address. Renaming the item updates the link text.
-- **Images**: paste (Ctrl+V) or drop them into a page.
-- **Focus mode** (Ctrl+Shift+F): only the page, other paragraphs faded, the line you are writing kept in the middle.
-- **Page versions**: save a version before a rewrite; look at it or bring it back later.
-- **Daily writing goal** with a streak and the last 14 days.
+<p align="center"><img src="assets/screenshot-editor.png" alt="Thoughts Maker: binder on the left, a page in the middle, its synopsis and notes on the right" width="900"></p>
+
+## Install
+
+1. Download **Thoughts-Maker-Setup-x.y.z.exe** from the [latest release](https://github.com/Ryobyte/thoughts-maker-exe/releases/latest).
+2. Open it. Windows may show **“Windows protected your PC”** because the app is not signed with a paid certificate — click **More info → Run anyway**.
+3. On first launch, name your **vault** and pick where it goes (Documents by default). That folder holds everything you write.
+
+To update, install the new version over the old one; your writing is not touched. Windows 10 or 11, 64-bit.
+
+## What it does
+
+**Write**
+- **Workflows** — one per book, course or article, each with its own pages and research. Start from a template: Book, Study, Article or Blank.
+- **Binder** of folders and pages, drag to reorder; three views: **Editor**, **Scrivenings** (a whole folder as one text) and **Corkboard** (index cards to plan).
+- **Arabic and English together** — each paragraph takes its own direction, with Noto Naskh for Arabic and Literata for Latin text.
+- **Links in the text** — type `!` and a name to link a page, web link, image or PDF; it turns blue and clickable.
+- **Images** — paste or drop them straight into a page.
+- **Focus mode**, **page versions** to go back to, and a **daily writing goal** with a streak.
 
 **Research**
-- The **+** next to Research adds a **link**, **image** or **PDF** (or drop files from Explorer).
-- PDFs open inside the app; **Quotes** keeps sentences from a PDF with their page number.
+- The **+** next to Research adds web links, images and PDFs. PDFs open inside the app, and **Quotes** keeps sentences with their page number.
 
-**Organising**
-- Select several items: **drag on empty space**, **hold** a row, **Ctrl/Shift+click**, or **Ctrl+A**. Then move, set status or delete them together.
-- Right-click anywhere in the binder for new items, rename, export, delete.
-- **Search** everything in a workflow (Ctrl+K), Arabic included.
-- **Undo** any delete (Ctrl+Z or the Undo bar) — pages, folders, whole workflows.
+**Organise**
+- Select several items by **dragging on empty space**, **Ctrl/Shift-click** or **Ctrl+A**; move, label or delete them together.
+- **Search** everything with Ctrl+K, and **undo** any delete with Ctrl+Z.
 
-**Exporting**
-- **PDF** with cover page, clickable table of contents and page numbers (Arabic books come out right-to-left).
-- **Word (.docx)** with chapters as headings, page numbers and right-to-left Arabic.
-- Markdown and HTML.
+**Export**
+- **PDF** with a cover page, clickable contents and page numbers (Arabic books come out right-to-left).
+- **Word (.docx)**, Markdown and HTML.
 
-**Safety**
-- Saves about a second after every change ("✓ Saved" in the toolbar; Ctrl+S saves at once).
-- One backup of each workflow per day (last 30 kept); bring any of them back as a copy from the vault window.
-- Unused images and PDFs can be moved out of the vault (never deleted).
+<p align="center">
+<img src="assets/screenshot-arabic.png" alt="An Arabic page written right-to-left" width="440">
+<img src="assets/screenshot-corkboard.png" alt="The corkboard: each page as an index card" width="440">
+</p>
 
-## Keyboard shortcuts
+## Your files
+
+```
+Thoughts Maker Vault/
+  <Workflow name>/        every workflow as ordinary folders and .md files, in binder order
+    Manuscript/
+      01 Chapter 1/
+        01 Scene 1.md
+    Research/
+  attachments/            your images and PDFs
+  backups/                one copy of each workflow per day
+```
+
+- The `.md` files open in any editor or in **Obsidian**; edits you make there come back into the app.
+- **Import a folder of .md files** (from the workflow list) turns any notes folder — an Obsidian vault, for example — into a workflow. The original folder is not changed.
+- Saves about a second after each change (“✓ Saved” at the top; Ctrl+S saves at once). Nothing is sent online.
+
+## Keyboard
 
 | Keys | Does |
 | --- | --- |
 | Ctrl+K | Search |
 | Ctrl+S | Save now |
 | Ctrl+N / Ctrl+Shift+N | New page / new folder |
-| Ctrl+Z | Undo (typing, or the last delete) |
+| Ctrl+Z | Undo typing, or the last delete |
 | Ctrl+Shift+F | Focus mode (Esc leaves) |
-| Delete | Delete the selected binder item |
-| F2 | Rename |
-| Ctrl+A (in the binder) | Select everything |
+| F2 / Delete | Rename / delete the selected item |
 | `!` in the text | Link to a page or source |
 
-Shortcuts work with any keyboard layout, Arabic included.
+Shortcuts work with an Arabic keyboard layout too.
 
-## Run it
+---
 
-You need [Node.js](https://nodejs.org) (version 18 or newer) and an internet connection the first time.
+<div dir="rtl" id="عربي">
 
-**Windows**
-- `run-desktop.bat` — builds the app and opens it.
-- `build-windows.bat` — builds the app and makes an installer in `desktop\release`.
+## عربي
 
-**Any system (browser version, no vault)**
+**Thoughts Maker** برنامج كتابة مجاني للكتب والمذاكرة والمقالات، بيدعم العربي بالكامل (من اليمين للشمال)، وكل حاجة بتتحفظ على جهازك.
 
-```bash
-npm install
-npm run dev        # http://localhost:5173
-```
+**التسطيب:** نزّل ملف **Setup** من [آخر إصدار](https://github.com/Ryobyte/thoughts-maker-exe/releases/latest) وافتحه. لو ظهرت رسالة **Windows protected your PC** دوس **More info** وبعدين **Run anyway**. أول ما تفتح البرنامج اختار اسم ومكان الخزنة (Vault).
 
-**Desktop app by hand**
+**أهم المميزات:**
+- **Workflows:** واحد لكل كتاب أو مادة أو مقالة، وكل واحد ليه صفحاته والريسيرش بتاعه.
+- **عربي وإنجليزي مع بعض:** كل فقرة بتاخد اتجاهها لوحدها، وبخط عربي مخصوص للكتب.
+- **لينكات زرقا جوه الكتابة:** اكتب `!` وبعدها اسم الصفحة أو اللينك.
+- **الريسيرش:** لينكات وصور وملفات PDF، ومعاها اقتباسات بأرقام الصفحات.
+- **التصدير:** PDF فيه غلاف وفهرس وأرقام صفحات، وملف Word.
+- **ملفاتك:** كل workflow بيبقى فولدر عادي فيه ملفات `.md` بنفس الترتيب، وبتتفتح في Obsidian.
+- **الأمان:** تراجع عن أي مسح بـ Ctrl+Z، ونسخة احتياطي كل يوم.
 
-```bash
-npm install
-npx vite build --mode single --outDir dist-single
-cp dist-single/index.html desktop/index.html
-cd desktop
-npm install
-npm start          # run it
-npm run dist       # make a Windows installer in desktop/release
-```
-
-## The vault
-
-On first launch the app asks for a vault name and location (default: Documents) and creates:
-
-```
-<Vault name>/
-  workflows/<id>.json   one file per workflow
-  workflows.json        which workflow is open, and their order
-  attachments/          imported images and PDFs
-  backups/              daily copies, deleted workflows, unused attachments
-```
-
-The vault can sit in OneDrive / Google Drive to reach it from another computer — just don't have the app open on two computers at once.
-
-## Code map
-
-| Path | What it does |
-| --- | --- |
-| `src/types.ts` | Data model: workflows (`Project`), binder items (`BinderNode`) |
-| `src/store.ts` | App state (Zustand): workflows, binder actions, multi-select, undo, versions, daily goal, vault saving |
-| `src/seed.ts` | Sample project and workflow templates |
-| `src/components/Binder.tsx` | Binder tree, drag-to-select, right-click menu, research + menu |
-| `src/components/RichEditor.tsx` | Text editor (Tiptap): images, links, focus mode |
-| `src/components/Views.tsx` | Editor, Scrivenings and Corkboard views |
-| `src/components/SourceViews.tsx` | Link, image and PDF screens, PDF quotes |
-| `src/components/WorkflowSwitcher.tsx` | Workflow list and new-workflow dialog |
-| `src/components/CompileModal.tsx` | Export window |
-| `src/lib/compile.ts` | Builds the HTML/Markdown export |
-| `src/lib/exportPdf.ts`, `exportDocx.ts` | PDF and Word export |
-| `src/lib/slashLinks.tsx` | The `!` link menu |
-| `src/lib/vault.ts`, `vaultSession.ts` | Talking to the desktop app, opening vaults |
-| `desktop/main.js` | Electron: window, vault files, backups, PDF printing |
-| `desktop/preload.js` | Safe bridge between the window and `main.js` |
-
-Built with React, TypeScript, Vite, Tailwind CSS, Tiptap, Zustand, Electron and docx.
+</div>
